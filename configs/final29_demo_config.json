@@ -1,0 +1,33 @@
+{
+  "default_model": "fusion",
+  "decode_mode": "constrained_demo",
+  "window_size": 40,
+  "stride": 6,
+  "smoothing_window": 5,
+  "confidence_threshold": 0.24,
+  "min_token_run": 1,
+  "blank_gap_frames": 8,
+  "low_margin_threshold": 0.05,
+  "fallback_enabled": true,
+  "fallback_model": "rgb",
+  "fallback_confidence_threshold": 0.3,
+  "repeated_token_collapse": true,
+  "topk": 5,
+  "constrained_demo_templates": [
+    ["STUDENT", "GO", "SCHOOL"],
+    ["STUDENT", "STUDY", "BOOK"],
+    ["MOTHER", "DRINK", "WATER"]
+  ],
+  "allowed_demo_vocab": [
+    "STUDENT",
+    "GO",
+    "SCHOOL",
+    "STUDY",
+    "BOOK",
+    "MOTHER",
+    "DRINK",
+    "WATER"
+  ],
+  "default_input": "dataset/processed/final29/demo_inputs_v2",
+  "showcase_output_root": "demo_outputs/final29_showcase"
+}

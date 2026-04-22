@@ -1,0 +1,64 @@
+{
+  "seed": 42,
+  "manifest_path": "dataset/manifests/phase2/final29_manifest_phase2_latest.csv",
+  "processed_root": "dataset/processed/final29",
+  "device_preference": "cuda",
+  "num_classes": 29,
+  "splits": ["train", "val", "test", "test_self"],
+  "phase4": {
+    "epochs": 14,
+    "batch_size": 64,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "scheduler_t_max": 14,
+    "num_workers": 4,
+    "checkpoint_dir": "checkpoints/final29/skeleton",
+    "report_dir": "reports/phase4",
+    "input_dim": 300,
+    "proj_dim": 128,
+    "hidden_dim": 128,
+    "dropout": 0.3,
+    "smoke": {
+      "epochs": 1,
+      "max_train": 128,
+      "max_eval_per_split": 64
+    }
+  },
+  "phase5": {
+    "epochs": 8,
+    "batch_size": 4,
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "scheduler_t_max": 8,
+    "num_workers": 2,
+    "checkpoint_dir": "checkpoints/final29/rgb",
+    "report_dir": "reports/phase5",
+    "hidden_dim": 256,
+    "dropout": 0.35,
+    "freeze_blocks": 6,
+    "focal_gamma": 2.0,
+    "use_pretrained": true,
+    "smoke": {
+      "epochs": 1,
+      "max_train": 64,
+      "max_eval_per_split": 32
+    }
+  },
+  "phase6": {
+    "epochs": 10,
+    "batch_size": 16,
+    "lr": 0.0005,
+    "weight_decay": 0.0001,
+    "scheduler_t_max": 10,
+    "num_workers": 2,
+    "checkpoint_dir": "checkpoints/final29/fusion",
+    "report_dir": "reports/phase6",
+    "dropout": 0.3,
+    "fusion_hidden": 256,
+    "smoke": {
+      "epochs": 1,
+      "max_train": 64,
+      "max_eval_per_split": 32
+    }
+  }
+}

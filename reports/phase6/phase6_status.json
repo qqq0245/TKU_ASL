@@ -1,0 +1,17 @@
+{
+  "phase": "phase6",
+  "executed": true,
+  "run_mode": "full",
+  "device": "cuda",
+  "train_completed": true,
+  "eval_completed": true,
+  "best_checkpoint": "checkpoints\\final29\\fusion\\best.pt",
+  "last_checkpoint": "checkpoints\\final29\\fusion\\last.pt",
+  "best_val_macro_f1": 0.445137955913818,
+  "train_samples": 521,
+  "val_samples": 120,
+  "metrics_csv": "reports\\phase6\\phase6_metrics.csv",
+  "confusion_csv": "reports\\phase6\\phase6_confusion_matrix.csv",
+  "test_evaluated": true,
+  "test_self_evaluated": true
+}

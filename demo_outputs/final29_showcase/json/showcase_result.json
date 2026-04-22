@@ -1,0 +1,102 @@
+{
+  "tag": "portable_rebaseline_20260423",
+  "input": "dataset\\processed\\final29\\demo_inputs_v2",
+  "default_model": "fusion",
+  "route_mode": true,
+  "route_config": "configs\\final29_demo_route_config.json",
+  "decode_mode": "constrained_demo",
+  "sequence_csv": "demo_outputs\\final29_showcase\\csv\\showcase_sequence_route_portable_rebaseline_20260423.csv",
+  "window_csv": "demo_outputs\\final29_showcase\\csv\\showcase_window_route_portable_rebaseline_20260423.csv",
+  "summary_txt": "demo_outputs\\final29_showcase\\text\\showcase_summary.txt",
+  "outputs": [
+    {
+      "video_path": "dataset\\processed\\final29\\demo_inputs_v2\\sentence1_STUDENT_GO_SCHOOL_v2_pause.mp4",
+      "model": "fusion",
+      "decode_mode": "constrained_demo",
+      "expected_sequence": "STUDENT GO SCHOOL",
+      "pred_sequence": "STUDENT GO SCHOOL",
+      "num_windows": "25",
+      "avg_confidence": "0.11856679742534955",
+      "raw_model_confidence": "0.49648077726364137",
+      "final_decision_confidence": "0.8542263101748747",
+      "avg_margin": "0.3233415162563324",
+      "segment_consistency": "0.5555555555555556",
+      "template_match": "1.0",
+      "template_margin": "0.6666666666666667",
+      "collapse_stability": "1.0",
+      "used_fallback": "no",
+      "fallback_reason": "",
+      "status": "ok"
+    },
+    {
+      "video_path": "dataset\\processed\\final29\\demo_inputs_v2\\sentence2_STUDENT_STUDY_BOOK_v2_pause.mp4",
+      "model": "fusion",
+      "decode_mode": "constrained_demo",
+      "expected_sequence": "STUDENT STUDY BOOK",
+      "pred_sequence": "STUDENT STUDY BOOK",
+      "num_windows": "24",
+      "avg_confidence": "0.28819936513900757",
+      "raw_model_confidence": "0.29569519869983196",
+      "final_decision_confidence": "0.8062958428289064",
+      "avg_margin": "0.12454575827966134",
+      "segment_consistency": "0.8",
+      "template_match": "1.0",
+      "template_margin": "0.6666666666666667",
+      "collapse_stability": "0.6666666666666666",
+      "used_fallback": "no",
+      "fallback_reason": "",
+      "status": "ok"
+    },
+    {
+      "video_path": "dataset\\processed\\final29\\demo_inputs_v2\\sentence3_MOTHER_DRINK_WATER_v2_pause.mp4",
+      "model": "rgb",
+      "decode_mode": "constrained_demo",
+      "expected_sequence": "MOTHER DRINK WATER",
+      "pred_sequence": "MOTHER DRINK WATER",
+      "num_windows": "25",
+      "avg_confidence": "0.0673573079208533",
+      "raw_model_confidence": "0.264058084487915",
+      "final_decision_confidence": "0.680593835781792",
+      "avg_margin": "0.14371831953525543",
+      "segment_consistency": "0.5714285714285714",
+      "template_match": "1.0",
+      "template_margin": "1.0",
+      "collapse_stability": "0.6666666666666666",
+      "used_fallback": "no",
+      "fallback_reason": "",
+      "status": "ok"
+    }
+  ],
+  "route_results": [
+    {
+      "sentence_group": "STUDENT GO SCHOOL",
+      "input_path": "dataset\\processed\\final29\\demo_inputs_v2\\sentence1_STUDENT_GO_SCHOOL_v2_pause.mp4",
+      "primary_model": "fusion",
+      "fallback_model": "rgb",
+      "decode_mode": "constrained_demo",
+      "sequence_csv": "demo_outputs\\final29_showcase\\csv\\showcase_sequence_student_go_school_portable_rebaseline_20260423.csv",
+      "window_csv": "demo_outputs\\final29_showcase\\csv\\showcase_window_student_go_school_portable_rebaseline_20260423.csv",
+      "status_json": "demo_outputs\\final29_showcase\\json\\showcase_status_student_go_school_portable_rebaseline_20260423.json"
+    },
+    {
+      "sentence_group": "STUDENT STUDY BOOK",
+      "input_path": "dataset\\processed\\final29\\demo_inputs_v2\\sentence2_STUDENT_STUDY_BOOK_v2_pause.mp4",
+      "primary_model": "fusion",
+      "fallback_model": "rgb",
+      "decode_mode": "constrained_demo",
+      "sequence_csv": "demo_outputs\\final29_showcase\\csv\\showcase_sequence_student_study_book_portable_rebaseline_20260423.csv",
+      "window_csv": "demo_outputs\\final29_showcase\\csv\\showcase_window_student_study_book_portable_rebaseline_20260423.csv",
+      "status_json": "demo_outputs\\final29_showcase\\json\\showcase_status_student_study_book_portable_rebaseline_20260423.json"
+    },
+    {
+      "sentence_group": "MOTHER DRINK WATER",
+      "input_path": "dataset\\processed\\final29\\demo_inputs_v2\\sentence3_MOTHER_DRINK_WATER_v2_pause.mp4",
+      "primary_model": "rgb",
+      "fallback_model": "fusion",
+      "decode_mode": "constrained_demo",
+      "sequence_csv": "demo_outputs\\final29_showcase\\csv\\showcase_sequence_mother_drink_water_portable_rebaseline_20260423.csv",
+      "window_csv": "demo_outputs\\final29_showcase\\csv\\showcase_window_mother_drink_water_portable_rebaseline_20260423.csv",
+      "status_json": "demo_outputs\\final29_showcase\\json\\showcase_status_mother_drink_water_portable_rebaseline_20260423.json"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "profile_id": "s3_011_deploy",
+  "profile_type": "deploy",
+  "description": "Production/demo profile for s3_011 frozen best-known stack. Optimized for stable output with minimal noise.",
+  "model": {
+    "run_reference": "stage3_run_s3_011",
+    "checkpoint": "E:/TKU_ASL_test/artifacts/core9_stage3/stage3_run_s3_011/best.pt",
+    "model_family": "bigru_attnpool",
+    "hidden_dim": 128,
+    "dropout": 0.1,
+    "head_type": "arcface",
+    "num_classes": 9
+  },
+  "inference": {
+    "threshold": 0.25,
+    "stability_ratio_min": 0.35,
+    "false_trigger_ratio_max": 0.60,
+    "decision_mode": "accepted_majority",
+    "min_live_frames": 8,
+    "rolling_stride": 4,
+    "majority_window_min": 3
+  },
+  "pair_overrides": {
+    "enabled": false,
+    "rules": [],
+    "notes": "No pair overrides in deploy profile. Model output is used as-is for maximum consistency."
+  },
+  "display": {
+    "show_confidence": false,
+    "show_top_k": false,
+    "show_stability_ratio": false,
+    "show_rolling_votes": false,
+    "label_display_mode": "final_only",
+    "min_display_confidence": 0.30,
+    "suppress_low_confidence_output": true
+  },
+  "known_limitations": {
+    "WANT_GO_confusion": "WANT may be predicted as GO on short clips. Accuracy: ~0/1 on WANT full9 eval video.",
+    "STUDY_WORK_confusion": "STUDY may be predicted as WORK. Accuracy: ~0/1 on STUDY full9 eval video.",
+    "LEARN_local_instability": "LEARN local test videos show 0/3 pass rate (predicted as WORK or STUDENT).",
+    "stable_classes": ["TEACHER", "STUDENT", "FAMILY", "GO", "SCHOOL", "WORK"],
+    "unstable_classes": ["WANT", "STUDY", "LEARN"]
+  },
+  "created": "2026-04-05",
+  "frozen_baseline": "s3_011"
+}

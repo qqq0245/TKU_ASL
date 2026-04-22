@@ -1,0 +1,17 @@
+{
+  "phase": "phase7c",
+  "default_showcase_mode": "fusion constrained_demo",
+  "backup_mode": "rgb constrained_demo",
+  "input_root": "dataset/processed/final29/demo_inputs_v2",
+  "showcase_output_root": "demo_outputs/final29_showcase",
+  "official_sequence_csv": "demo_outputs\\final29_showcase\\csv\\showcase_sequence_fusion_20260408_110656.csv",
+  "official_contrast_csv": "demo_outputs\\final29_showcase\\csv\\showcase_sequence_rgb_20260408_110656.csv",
+  "official_summary_txt": "demo_outputs\\final29_showcase\\text\\showcase_summary.txt",
+  "official_result_json": "demo_outputs\\final29_showcase\\json\\showcase_result.json",
+  "outputs": {
+    "STUDENT GO SCHOOL": "STUDENT GO SCHOOL",
+    "STUDENT STUDY BOOK": "STUDENT STUDY BOOK",
+    "MOTHER DRINK WATER": "MOTHER DRINK WATER"
+  },
+  "deliverable_ready": true
+}

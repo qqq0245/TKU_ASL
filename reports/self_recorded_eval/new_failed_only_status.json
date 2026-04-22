@@ -1,0 +1,15 @@
+{
+  "new_recordings_detected": 6,
+  "new_results_rows": 6,
+  "fusion_success_count": 2,
+  "replaceable_new_clips": [
+    "MOTHER_DRINK_WATER_4.mp4",
+    "MOTHER_DRINK_WATER_5.mp4"
+  ],
+  "projected_global_success_if_replaced": {
+    "success": 7,
+    "total": 9
+  },
+  "llm_used": false,
+  "device": "cuda"
+}

@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local environments
+.venv/
+venv/
+.python-version
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime outputs that should stay local
+reports/portable_bundle_validation/
+demo_outputs/final29_showcase/ui_runs/
+
+# Optional local logs
+*.log
+tmp_*.log

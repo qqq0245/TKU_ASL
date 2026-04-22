@@ -1,0 +1,435 @@
+QMainWindow, QWidget#MainCentralWidget, QWidget#ContentContainer, QStackedWidget#MainStack {
+    background: #F7F8FA;
+}
+
+QWidget {
+    background: #F7F8FA;
+    color: #1f2a37;
+    font-family: "Segoe UI", "Microsoft JhengHei UI", sans-serif;
+    font-size: 13px;
+}
+
+QLabel {
+    background: transparent;
+}
+
+#TopNav {
+    background: #FFFFFF;
+    border-bottom: 1px solid #d7dee7;
+}
+
+#BrandLabel {
+    color: #1f4f82;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+QPushButton[nav="true"] {
+    border: none;
+    background: transparent;
+    color: #4b5563;
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+QPushButton[nav="true"][active="true"] {
+    color: #1f4f82;
+    background: #e9f1fb;
+}
+
+#DeveloperButton {
+    border: 1px solid #d7dee7;
+    background: #ffffff;
+    color: #415166;
+    border-radius: 14px;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+#DeveloperButton:checked {
+    background: #e9f1fb;
+    color: #1f4f82;
+}
+
+#SideNav {
+    background: #FFFFFF;
+    border-right: 1px solid #d7dee7;
+}
+
+QScrollArea#PageScrollArea,
+QScrollArea#VideoRightScroll,
+QScrollArea,
+QAbstractScrollArea {
+    background: #F7F8FA;
+    border: none;
+}
+
+QWidget#PageScrollViewport,
+QWidget#VideoRightScrollViewport,
+QWidget#qt_scrollarea_viewport {
+    background: #F7F8FA;
+}
+
+QScrollArea > QWidget > QWidget {
+    background: #F7F8FA;
+}
+
+#SideNavTitle {
+    color: #1f4f82;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+#SideNavSubtitle {
+    color: #667587;
+    font-size: 11px;
+}
+
+QPushButton[sideNavButton="true"] {
+    background: transparent;
+    border: none;
+    text-align: left;
+    border-radius: 12px;
+    color: #4b5563;
+    font-weight: 600;
+    padding: 10px 12px;
+    font-size: 13px;
+}
+
+QPushButton[sideNavButton="true"][active="true"] {
+    background: #e9f1fb;
+    color: #1f4f82;
+}
+
+#HomeHeadline {
+    font-size: 34px;
+    line-height: 1.15;
+    font-weight: 800;
+    color: #1f2a37;
+}
+
+#HomeSubtitle, #PageSubtitle {
+    font-size: 14px;
+    line-height: 1.4;
+    color: #4f5d6e;
+}
+
+#PageTitle {
+    font-size: 28px;
+    font-weight: 800;
+}
+
+#EntryCard, #GuideCard, #ResultCard, #CandidateList, #QualityTipCard, #CollapsiblePanel, #VideoPreview, #StatusCard, #RecentFrame {
+    background: #ffffff;
+    border-radius: 14px;
+    border: 1px solid #d9e0e8;
+}
+
+#VideoPageRoot, #VideoLeftPane, #VideoRightPane {
+    background: #F7F8FA;
+}
+
+#EntryCard {
+    min-height: 250px;
+}
+
+#EntryCardIcon, #DropzoneIcon {
+    background: #deebfb;
+    color: #1f4f82;
+    border-radius: 16px;
+    min-width: 38px;
+    min-height: 38px;
+    max-width: 38px;
+    max-height: 38px;
+    font-size: 20px;
+    qproperty-alignment: 'AlignCenter';
+}
+
+#EntryCardTitle {
+    font-size: 18px;
+    font-weight: 800;
+}
+
+#EntryCardBody, #MutedBody, #PreviewHint {
+    color: #5d6a78;
+    font-size: 12px;
+    line-height: 1.35;
+}
+
+#GuideThumb {
+    background: #2d4968;
+    color: #f4f7fb;
+    border-radius: 12px;
+    min-width: 62px;
+    min-height: 62px;
+    max-width: 62px;
+    max-height: 62px;
+    qproperty-alignment: 'AlignCenter';
+}
+
+#GuideBadge {
+    color: #365f8c;
+    background: #e8f1fb;
+    border-radius: 7px;
+    padding: 3px 7px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+#GuideTitle, #SectionTitle, #QualityTipTitle {
+    font-size: 15px;
+    font-weight: 800;
+}
+
+#UploadDropzone {
+    background: #f9fbfd;
+    border: 1px dashed #b6c2d0;
+    border-radius: 14px;
+}
+
+#UploadDropzone[dragging="true"] {
+    border: 1px dashed #1f4f82;
+    background: #eef5fd;
+}
+
+#DropzoneTitle {
+    font-size: 18px;
+    font-weight: 800;
+}
+
+#VideoPreview {
+    min-height: 220px;
+}
+
+#PreviewCanvas {
+    background: #f4f7fa;
+    border: 1px solid #d9e0e8;
+    border-radius: 10px;
+    color: #6a7481;
+    padding: 6px;
+}
+
+#PreviewFileName {
+    font-size: 12px;
+    font-weight: 700;
+    color: #3f4c5d;
+}
+
+#CameraPreview {
+    background: #1d2733;
+    border-radius: 16px;
+}
+
+#CameraPreviewLabel {
+    color: rgba(255, 255, 255, 0.38);
+    font-size: 18px;
+    font-weight: 700;
+}
+
+#CardKicker, #MetaTitle {
+    color: #355f8c;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+#ResultWord {
+    font-size: 42px;
+    font-weight: 900;
+}
+
+#MetaValue {
+    font-size: 18px;
+    font-weight: 800;
+    color: #1f2a37;
+}
+
+QLabel[class="status-chip"] {
+    padding: 5px 10px;
+    border-radius: 11px;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+QLabel[class="status-chip"][tone="neutral"] {
+    background: #eceff3;
+    color: #5d6a78;
+}
+
+QLabel[class="status-chip"][tone="warning"] {
+    background: #f8e8d3;
+    color: #8b5a2b;
+}
+
+QLabel[class="status-chip"][tone="success"] {
+    background: #d8efe2;
+    color: #2f6f4f;
+}
+
+#CandidateRow {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+#CandidateWord {
+    font-size: 14px;
+    font-weight: 800;
+}
+
+#CandidateScore {
+    color: #667587;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+#QualityTipCard {
+    background: #fbf3e8;
+    border: 1px solid #ead7bf;
+}
+
+#QualityTipBody {
+    color: #6d4f2f;
+    font-size: 12px;
+    line-height: 1.35;
+}
+
+#CollapsibleButton {
+    text-align: left;
+    border: none;
+    background: transparent;
+    padding: 10px;
+    font-size: 12px;
+    font-weight: 800;
+    color: #415166;
+}
+
+#DebugTextPanel {
+    background: #232b35;
+    color: #eef2f6;
+    border: none;
+    border-radius: 8px;
+    padding: 8px;
+    font-family: Consolas, monospace;
+    font-size: 11px;
+}
+
+#StatusHeadline {
+    font-size: 17px;
+    font-weight: 800;
+    color: #1f4f82;
+}
+
+QProgressBar {
+    border: none;
+    background: #e4eaf1;
+    border-radius: 5px;
+    min-height: 7px;
+    max-height: 7px;
+}
+
+QProgressBar::chunk {
+    background: #5c8ab9;
+    border-radius: 5px;
+}
+
+#RecentList {
+    background: transparent;
+    border: none;
+    outline: none;
+}
+
+#RecentList::item {
+    background: #f8fafc;
+    border-radius: 9px;
+    padding: 8px 10px;
+    margin: 0 0 5px 0;
+}
+
+QPushButton {
+    border: none;
+}
+
+#PrimaryButton, #PrimaryPillButton {
+    background: #2f6ea8;
+    color: white;
+    padding: 9px 14px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 700;
+    min-height: 28px;
+}
+
+#SecondaryButton, #SecondaryPillButton {
+    background: #ffffff;
+    color: #1f4f82;
+    padding: 7px 12px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 700;
+    border: 1px solid #d5deea;
+    min-height: 26px;
+}
+
+#TextButton {
+    background: transparent;
+    color: #1f4f82;
+    padding: 6px 10px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+QPushButton:hover {
+    background-color: #eef5fd;
+}
+
+QPushButton:disabled {
+    background: #e3e7ec;
+    color: #8a95a3;
+}
+
+#ModelStatusLabel {
+    color: #5d6a78;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+#SettingDesc {
+    color: #667587;
+    font-size: 12px;
+    margin-bottom: 2px;
+}
+
+QComboBox, QCheckBox {
+    font-size: 12px;
+}
+
+QComboBox {
+    background: #ffffff;
+    border: 1px solid #d5deea;
+    border-radius: 8px;
+    padding: 4px 8px;
+    min-height: 24px;
+}
+
+QCheckBox {
+    spacing: 8px;
+    color: #1f2a37;
+    padding: 2px 0;
+}
+
+QCheckBox::indicator {
+    width: 14px;
+    height: 14px;
+    border-radius: 7px;
+    border: 1px solid #9ca8b7;
+    background: #ffffff;
+}
+
+QCheckBox::indicator:checked {
+    background: #2f6ea8;
+    border: 1px solid #2f6ea8;
+}

@@ -1,0 +1,51 @@
+{
+  "seed": 42,
+  "device_preference": "cuda",
+  "base_manifest_path": "dataset/manifests/phase2/final29_manifest_phase2_latest.csv",
+  "manifest_path": "dataset/manifests/demo8/demo8_manifest.csv",
+  "processed_root": "dataset/processed/final29",
+  "labels": [
+    "STUDENT",
+    "GO",
+    "SCHOOL",
+    "STUDY",
+    "BOOK",
+    "MOTHER",
+    "DRINK",
+    "WATER"
+  ],
+  "hard_negative_pairs": [
+    ["STUDY", "SCHOOL"],
+    ["DRINK", "WATER"],
+    ["STUDENT", "FAMILY"],
+    ["BOOK", "STUDY"]
+  ],
+  "report_dir": "reports/demo8",
+  "checkpoint_dir": "checkpoints/demo8",
+  "skeleton_checkpoint": "checkpoints/final29/skeleton/best.pt",
+  "rgb_checkpoint": "checkpoints/final29/rgb/best.pt",
+  "fusion": {
+    "epochs": 12,
+    "batch_size": 12,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "scheduler_t_max": 12,
+    "num_workers": 2,
+    "fusion_hidden": 256,
+    "dropout": 0.25,
+    "hard_negative_weight": 0.2,
+    "hard_negative_margin": 0.15,
+    "smoke": {
+      "epochs": 1,
+      "max_train": 48,
+      "max_eval_per_split": 24
+    }
+  },
+  "calibration": {
+    "enabled": true,
+    "fit_split": "val",
+    "max_iter": 50,
+    "uncertainty_threshold": 0.62,
+    "topk_option_limit": 3
+  }
+}

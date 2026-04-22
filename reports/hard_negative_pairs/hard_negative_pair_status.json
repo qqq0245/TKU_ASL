@@ -1,0 +1,14 @@
+{
+  "config": "configs\\final29_training_config.json",
+  "models": [
+    "fusion",
+    "rgb"
+  ],
+  "splits": [
+    "test",
+    "val"
+  ],
+  "summary_csv": "reports\\hard_negative_pairs\\hard_negative_pair_summary.csv",
+  "detail_csv": "reports\\hard_negative_pairs\\hard_negative_pair_detail.csv",
+  "report_md": "reports\\hard_negative_pairs\\hard_negative_pair_report.md"
+}

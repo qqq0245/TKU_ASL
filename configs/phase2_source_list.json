@@ -1,0 +1,74 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-04-07",
+  "sources": [
+    {
+      "source_name": "ASLLVD",
+      "source_type": "academic_dataset",
+      "priority": 1,
+      "collection_mode": "semi_auto",
+      "allowed_domains": [
+        "www.bu.edu",
+        "www.cs.bu.edu"
+      ],
+      "reference_url": "https://www.bu.edu/asllrp/asl-lvd/",
+      "license_or_usage_note": "Academic and educational use only. Keep source attribution in manifest notes.",
+      "default_output_dir": "dataset/raw/phase2_collected/ASLLVD",
+      "notes": "First-choice supplementation source for low-resource glosses."
+    },
+    {
+      "source_name": "Handspeak",
+      "source_type": "dictionary_website",
+      "priority": 2,
+      "collection_mode": "manual",
+      "allowed_domains": [
+        "www.handspeak.com"
+      ],
+      "reference_url": "https://www.handspeak.com",
+      "license_or_usage_note": "Respect website terms. Use for research/demo only and keep original page URL in metadata.",
+      "default_output_dir": "dataset/raw/phase2_collected/Handspeak",
+      "notes": "Primary manual fallback when ASLLVD coverage is missing."
+    },
+    {
+      "source_name": "SigningSavvy",
+      "source_type": "dictionary_website",
+      "priority": 3,
+      "collection_mode": "manual",
+      "allowed_domains": [
+        "www.signingsavvy.com"
+      ],
+      "reference_url": "https://www.signingsavvy.com",
+      "license_or_usage_note": "Respect Terms of Use. Do not redistribute source videos; store only permitted local copies.",
+      "default_output_dir": "dataset/raw/phase2_collected/SigningSavvy",
+      "notes": "Secondary manual source for uncovered glosses."
+    },
+    {
+      "source_name": "ASL-LEX",
+      "source_type": "academic_lexicon",
+      "priority": 4,
+      "collection_mode": "semi_auto",
+      "allowed_domains": [
+        "asl-lex.org",
+        "github.com"
+      ],
+      "reference_url": "https://asl-lex.org",
+      "license_or_usage_note": "Use according to ASL-LEX dataset terms with citation in reports.",
+      "default_output_dir": "dataset/raw/phase2_collected/ASL-LEX",
+      "notes": "Academic backup source with strong annotation quality."
+    },
+    {
+      "source_name": "YouTube",
+      "source_type": "video_platform",
+      "priority": 5,
+      "collection_mode": "manual",
+      "allowed_domains": [
+        "www.youtube.com",
+        "youtu.be"
+      ],
+      "reference_url": "https://www.youtube.com",
+      "license_or_usage_note": "Collect only from educational channels with reusable or research-safe usage context. Record channel URL and video ID.",
+      "default_output_dir": "dataset/raw/phase2_collected/YouTube",
+      "notes": "Last-resort supplementation source when curated datasets are insufficient."
+    }
+  ]
+}

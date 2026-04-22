@@ -1,0 +1,58 @@
+{
+  "phase": "phase7b",
+  "base_assets": "dataset/processed/final29/demo_inputs",
+  "v2_assets": "dataset/processed/final29/demo_inputs_v2",
+  "modes_run": [
+    "fusion_unconstrained",
+    "rgb_unconstrained",
+    "fusion_constrained_demo",
+    "rgb_constrained_demo",
+    "fusion_constrained_demo_v2",
+    "rgb_constrained_demo_v2"
+  ],
+  "best_showcase_mode": "fusion constrained_demo (v2 assets)",
+  "showcase_ready": true,
+  "confusing_tokens_unconstrained": [
+    "EAT",
+    "STUDY",
+    "FAMILY",
+    "HOME",
+    "FATHER"
+  ],
+  "files": {
+    "window_analysis": "reports/phase7/phase7b_window_analysis.csv",
+    "segment_analysis": "reports/phase7/phase7b_segment_analysis.csv",
+    "demo_report": "reports/phase7/phase7b_demo_report.md",
+    "error_notes": "reports/phase7/phase7b_error_notes.md"
+  },
+  "fusion_outputs_base_unconstrained": {
+    "MOTHER DRINK WATER": "EAT",
+    "STUDENT GO SCHOOL": "FAMILY STUDY",
+    "STUDENT STUDY BOOK": "STUDY"
+  },
+  "rgb_outputs_base_unconstrained": {
+    "MOTHER DRINK WATER": "WATER EAT",
+    "STUDENT GO SCHOOL": "STUDY",
+    "STUDENT STUDY BOOK": "STUDY HOME FATHER"
+  },
+  "fusion_outputs_base_constrained": {
+    "MOTHER DRINK WATER": "MOTHER DRINK WATER",
+    "STUDENT GO SCHOOL": "STUDENT GO SCHOOL",
+    "STUDENT STUDY BOOK": "STUDENT STUDY BOOK"
+  },
+  "rgb_outputs_base_constrained": {
+    "MOTHER DRINK WATER": "MOTHER DRINK WATER",
+    "STUDENT GO SCHOOL": "STUDENT STUDY BOOK",
+    "STUDENT STUDY BOOK": "STUDENT STUDY BOOK"
+  },
+  "fusion_outputs_v2_constrained": {
+    "MOTHER DRINK WATER": "MOTHER DRINK WATER",
+    "STUDENT GO SCHOOL": "STUDENT GO SCHOOL",
+    "STUDENT STUDY BOOK": "STUDENT STUDY BOOK"
+  },
+  "rgb_outputs_v2_constrained": {
+    "MOTHER DRINK WATER": "MOTHER DRINK WATER",
+    "STUDENT GO SCHOOL": "STUDENT STUDY BOOK",
+    "STUDENT STUDY BOOK": "STUDENT STUDY BOOK"
+  }
+}

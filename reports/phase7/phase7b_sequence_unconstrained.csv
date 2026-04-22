@@ -1,0 +1,9 @@
+video_path,model,decode_mode,expected_sequence,pred_sequence,num_windows,avg_confidence,used_fallback,fallback_reason,status
+dataset\processed\final29\demo_inputs\sentence1_STUDENT_GO_SCHOOL.mp4,fusion,unconstrained,STUDENT GO SCHOOL,FAMILY STUDY,17,0.4861611776492175,no,,ok
+dataset\processed\final29\demo_inputs\sentence1_STUDENT_GO_SCHOOL.mp4,rgb,unconstrained,STUDENT GO SCHOOL,STUDY,17,0.21155462282545426,no,,ok
+dataset\processed\final29\demo_inputs\sentence2_STUDENT_STUDY_BOOK.mp4,fusion,unconstrained,STUDENT STUDY BOOK,STUDY,15,0.2962627430756887,no,,ok
+dataset\processed\final29\demo_inputs\sentence2_STUDENT_STUDY_BOOK.mp4,rgb,unconstrained,STUDENT STUDY BOOK,STUDY HOME FATHER,15,0.1495915507276853,no,,ok
+dataset\processed\final29\demo_inputs\sentence2_STUDENT_STUDY_BOOK.mp4,fusion_with_fallback,unconstrained,STUDENT STUDY BOOK,STUDY,0,0.2962627430756887,no,fallback_not_better,ok
+dataset\processed\final29\demo_inputs\sentence3_MOTHER_DRINK_WATER.mp4,fusion,unconstrained,MOTHER DRINK WATER,EAT,17,0.3576197957291323,no,,ok
+dataset\processed\final29\demo_inputs\sentence3_MOTHER_DRINK_WATER.mp4,rgb,unconstrained,MOTHER DRINK WATER,WATER EAT,17,0.2312877984607921,no,,ok
+dataset\processed\final29\demo_inputs\sentence3_MOTHER_DRINK_WATER.mp4,fusion_with_fallback,unconstrained,MOTHER DRINK WATER,EAT,0,0.3576197957291323,no,fallback_not_better,ok

@@ -1,0 +1,10 @@
+{
+  "generated_at": "2026-04-20T01:57:21",
+  "primary_mode": "fusion_constrained_demo",
+  "success_count": 5,
+  "total_primary_videos": 9,
+  "most_stable_sentence": "STUDENT GO SCHOOL",
+  "main_problem": "vision model confusion on self-recorded videos",
+  "next_fix": "model",
+  "llm_issue_present": true
+}

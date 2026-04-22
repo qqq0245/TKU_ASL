@@ -1,0 +1,30 @@
+﻿{
+  "provider": "ollama",
+  "base_url": "http://127.0.0.1:11434",
+  "model": "qwen2.5:1.5b",
+  "fallback_model": "llama3.2:1b",
+  "temperature": 0.2,
+  "top_p": 0.9,
+  "max_tokens": 256,
+  "timeout_sec": 60,
+  "natural_language": "en-US",
+  "allow_function_words_in_natural_text": true,
+  "allowed_demo_vocab": [
+    "STUDENT",
+    "GO",
+    "SCHOOL",
+    "STUDY",
+    "BOOK",
+    "MOTHER",
+    "DRINK",
+    "WATER"
+  ],
+  "constrained_demo_templates": [
+    ["STUDENT", "GO", "SCHOOL"],
+    ["STUDENT", "STUDY", "BOOK"],
+    ["MOTHER", "DRINK", "WATER"]
+  ],
+  "uncertainty_threshold": 0.45,
+  "topk_option_limit": 3
+}
+

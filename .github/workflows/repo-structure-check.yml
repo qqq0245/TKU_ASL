@@ -1,0 +1,55 @@
+name: Repo Structure Check
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+jobs:
+  structure-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Verify required surface exists
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          required = [
+              Path("README.md"),
+              Path("requirements_portable.txt"),
+              Path("configs/final29_demo_config.json"),
+              Path("configs/final29_demo_route_config.json"),
+              Path("scripts/run_demo_showcase.py"),
+              Path("scripts/verify_portable_bundle.py"),
+              Path("stitch/app/main.py"),
+              Path("llm/postprocess_sentence.py"),
+              Path("checkpoints/final29/fusion/best.pt"),
+              Path("checkpoints/final29/rgb/best.pt"),
+              Path("dataset/processed/final29/demo_inputs_v2"),
+          ]
+          missing = [str(path) for path in required if not path.exists()]
+          if missing:
+              raise SystemExit("Missing required paths: " + ", ".join(missing))
+          print("Required paths verified.")
+          PY
+
+      - name: Compile active Python files
+        run: |
+          python -m py_compile \
+            stitch/app/main.py \
+            stitch/app/ui/main_window.py \
+            stitch/app/ui/pages/video_page.py \
+            stitch/app/services/inference_bridge.py \
+            stitch/app/services/inference_service.py \
+            scripts/infer_sentence_demo.py \
+            scripts/run_demo_showcase.py \
+            scripts/stitch_smoke_test.py \
+            scripts/verify_portable_bundle.py

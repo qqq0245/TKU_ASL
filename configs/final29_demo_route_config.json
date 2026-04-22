@@ -1,0 +1,55 @@
+{
+  "route_version": "final29_demo_route_v1",
+  "global_policy": {
+    "primary_model": "fusion",
+    "fallback_model": "rgb",
+    "decode_mode": "constrained_demo",
+    "enable_llm": false,
+    "llm_policy": "non_blocking_postprocess_only",
+    "confidence_policy": {
+      "primary_min_final_confidence": 0.72,
+      "max_uncertain_segments_before_fallback": 2,
+      "max_template_margin_risk": 0.1
+    },
+    "failure_handling_policy": {
+      "on_low_confidence": "trigger_rgb_fallback_and_use_higher_final_confidence_result",
+      "on_unstable_segments": "trigger_rgb_fallback",
+      "on_primary_model_confusion": "use_sentence_level_override_if_defined"
+    }
+  },
+  "sentence_routes": [
+    {
+      "sentence_group": "STUDENT GO SCHOOL",
+      "primary_model": "fusion",
+      "fallback_model": "rgb",
+      "decode_mode": "constrained_demo",
+      "enable_llm": false,
+      "confidence_policy": "use_global",
+      "failure_handling_policy": "use_global"
+    },
+    {
+      "sentence_group": "STUDENT STUDY BOOK",
+      "primary_model": "fusion",
+      "fallback_model": "rgb",
+      "decode_mode": "constrained_demo",
+      "enable_llm": false,
+      "confidence_policy": "use_global",
+      "failure_handling_policy": "use_global"
+    },
+    {
+      "sentence_group": "MOTHER DRINK WATER",
+      "primary_model": "rgb",
+      "fallback_model": "fusion",
+      "decode_mode": "constrained_demo",
+      "enable_llm": false,
+      "confidence_policy": {
+        "primary_min_final_confidence": 0.65,
+        "max_uncertain_segments_before_fallback": 3
+      },
+      "failure_handling_policy": {
+        "on_low_confidence": "rerun_fusion_secondary_check_but_keep_rgb_if_fusion_predicts_STUDENT_GO_SCHOOL",
+        "on_unstable_segments": "switch_to_backup_video"
+      }
+    }
+  ]
+}

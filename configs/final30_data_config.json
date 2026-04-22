@@ -1,0 +1,71 @@
+{
+  "manifest_output": "dataset/manifests/final29_manifest.csv",
+  "report_prefix": "final29",
+  "low_resource_threshold": 15,
+  "split": {
+    "seed": 42,
+    "train_ratio": 0.7,
+    "val_ratio": 0.15,
+    "test_ratio": 0.15
+  },
+  "target_glosses": [
+    "EAT",
+    "DRINK",
+    "HELP",
+    "GIVE",
+    "WORK",
+    "STUDY",
+    "LEARN",
+    "LIKE",
+    "TEACHER",
+    "STUDENT",
+    "MOTHER",
+    "FATHER",
+    "FRIEND",
+    "YOU",
+    "SCHOOL",
+    "HOME",
+    "WATER",
+    "BOOK",
+    "CAR",
+    "HELLO",
+    "SORRY",
+    "PLEASE",
+    "THANK-YOU",
+    "YES",
+    "NO",
+    "FINE",
+    "FAMILY",
+    "WANT",
+    "GO"
+  ],
+  "dropped_glosses": [
+    "FOOD"
+  ],
+  "dropped_reason_map": {
+    "FOOD": "dropped_gloss_similarity_conflict"
+  },
+  "sources": [
+    {
+      "name": "WLASL",
+      "root": "datasets/wlasl/videos/final30"
+    },
+    {
+      "name": "ASLLVD_BU",
+      "root": "datasets/core21_cross_dataset/asllvd_bu"
+    },
+    {
+      "name": "HF21",
+      "root": "datasets/core21_cross_dataset/hf_zahid"
+    },
+    {
+      "name": "Core6",
+      "root": "datasets/core6_round2/hf_zahid"
+    },
+    {
+      "name": "ASL_SINGLE_SIGNS",
+      "root": "dataset/raw/phase2_collected/_incoming/ASL_SINGLE_SIGNS"
+    }
+  ],
+  "include_self_test_video_dir": "test_video"
+}

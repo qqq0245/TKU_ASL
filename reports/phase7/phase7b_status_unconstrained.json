@@ -1,0 +1,23 @@
+{
+  "phase": "phase7b",
+  "input": "dataset\\processed\\final29\\demo_inputs",
+  "models": [
+    "fusion",
+    "rgb"
+  ],
+  "decode_mode": "unconstrained",
+  "videos_processed": 3,
+  "window_size": 40,
+  "stride": 6,
+  "smoothing_window": 5,
+  "confidence_threshold": 0.25,
+  "min_token_run": 2,
+  "blank_gap_frames": 12,
+  "margin_threshold": 0.06,
+  "fallback_enabled": true,
+  "fallback_model": "rgb",
+  "window_csv": "reports\\phase7\\phase7b_window_unconstrained.csv",
+  "sequence_csv": "reports\\phase7\\phase7b_sequence_unconstrained.csv",
+  "segment_csv": "reports\\phase7\\phase7b_segment_analysis.csv",
+  "ready": true
+}

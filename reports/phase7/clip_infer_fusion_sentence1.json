@@ -1,0 +1,29 @@
+{
+  "input": "dataset\\processed\\final29\\demo_inputs\\sentence1_STUDENT_GO_SCHOOL.mp4",
+  "model": "fusion",
+  "checkpoint": "checkpoints\\final29\\fusion\\best.pt",
+  "top1": "FAMILY",
+  "top1_confidence": 0.2159399688243866,
+  "topk": [
+    {
+      "gloss": "FAMILY",
+      "confidence": 0.2159399688243866
+    },
+    {
+      "gloss": "CAR",
+      "confidence": 0.1789337396621704
+    },
+    {
+      "gloss": "SCHOOL",
+      "confidence": 0.09496301412582397
+    },
+    {
+      "gloss": "WANT",
+      "confidence": 0.08707223832607269
+    },
+    {
+      "gloss": "GIVE",
+      "confidence": 0.07305815070867538
+    }
+  ]
+}

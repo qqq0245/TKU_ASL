@@ -1,0 +1,103 @@
+{
+  "cases": [
+    {
+      "case": "route_default_ui_alignment",
+      "artifacts": [
+        "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\reports\\ui_interactive_validation\\route_default_01_selected.png",
+        "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\reports\\ui_interactive_validation\\route_default_02_result.png"
+      ],
+      "request": {
+        "model_name": "rgb",
+        "decode_mode": "constrained_demo",
+        "allow_fallback": true,
+        "enable_llm": false
+      },
+      "result": {
+        "main_result": "MOTHER DRINK WATER",
+        "model_used": "rgb",
+        "decode_mode": "constrained_demo",
+        "fallback_used": false,
+        "fallback_attempted": false,
+        "summary_path": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\demo_outputs\\final29_showcase\\ui_runs\\20260423_001035_201176\\run_summary.json",
+        "run_dir": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\demo_outputs\\final29_showcase\\ui_runs\\20260423_001035_201176"
+      }
+    },
+    {
+      "case": "slow_correction_success",
+      "artifacts": [
+        "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\reports\\ui_interactive_validation\\correction_slow_01_result.png",
+        "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\reports\\ui_interactive_validation\\correction_slow_02_in_progress.png",
+        "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\reports\\ui_interactive_validation\\correction_slow_03_completed.png"
+      ],
+      "selection": {
+        "segment_index": 0,
+        "choice": "FRIEND"
+      },
+      "ui_state": {
+        "main_result_label": "The student is studying from a book.",
+        "runtime_status": "狀態：辨識完成（已修正）",
+        "llm_note": "LLM 備註：Confidence: raw=0.296 | final=0.806 | margin=0.125 | template_match=1.000 | template_margin=0.667"
+      },
+      "artifact_checks": {
+        "corrected_result_path": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\demo_outputs\\final29_showcase\\ui_runs\\20260423_001048_537492\\llm\\corrected_result.json",
+        "final_result_path": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\demo_outputs\\final29_showcase\\ui_runs\\20260423_001048_537492\\llm\\final_result.txt",
+        "corrected_status": "llm_rerun_complete",
+        "final_tokens": [
+          "FRIEND",
+          "STUDY",
+          "BOOK"
+        ],
+        "natural_text": "The student is studying from a book."
+      }
+    },
+    {
+      "case": "timeout_correction_failure",
+      "artifacts": [
+        "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\reports\\ui_interactive_validation\\correction_timeout_01_result.png",
+        "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\reports\\ui_interactive_validation\\correction_timeout_02_in_progress.png",
+        "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\reports\\ui_interactive_validation\\correction_timeout_03_error.png"
+      ],
+      "selection": {
+        "segment_index": 0,
+        "choice": "FRIEND"
+      },
+      "ui_state": {
+        "main_result_label": "FRIEND STUDY BOOK",
+        "runtime_status": "狀態：LLM 修正失敗：simulated timeout",
+        "llm_note": "LLM 備註：LLM 修正失敗：simulated timeout"
+      },
+      "artifact_checks": {
+        "corrected_result_path": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\demo_outputs\\final29_showcase\\ui_runs\\20260423_001134_431628\\llm\\corrected_result.json",
+        "corrected_status": "llm_rerun_failed",
+        "llm_error_message": "simulated timeout",
+        "final_tokens": [
+          "FRIEND",
+          "STUDY",
+          "BOOK"
+        ]
+      }
+    },
+    {
+      "case": "rapid_reclick_last_choice_wins",
+      "selection": {
+        "segment_index": 0,
+        "first_choice": "FRIEND",
+        "second_choice": "FAMILY",
+        "current_choice": "STUDENT"
+      },
+      "final_ui": {
+        "main_result_label": "The student is studying from a book.",
+        "runtime_status": "狀態：辨識完成（已修正）"
+      },
+      "artifact_checks": {
+        "corrected_result_path": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\demo_outputs\\final29_showcase\\ui_runs\\20260423_001213_218602\\llm\\corrected_result.json",
+        "final_tokens": [
+          "FAMILY",
+          "STUDY",
+          "BOOK"
+        ],
+        "natural_text": "The student is studying from a book."
+      }
+    }
+  ]
+}

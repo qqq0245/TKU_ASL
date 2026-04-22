@@ -1,0 +1,2 @@
+video_path,model,decode_mode,expected_sequence,pred_sequence,num_windows,avg_confidence,raw_model_confidence,final_decision_confidence,avg_margin,segment_consistency,template_match,template_margin,collapse_stability,used_fallback,fallback_reason,status
+dataset\processed\final29\demo_inputs_v2\sentence1_STUDENT_GO_SCHOOL_v2_pause.mp4,fusion,constrained_demo,STUDENT GO SCHOOL,STUDENT GO SCHOOL,25,0.11856679742534955,0.49648077726364137,0.8542263101748747,0.3233415162563324,0.5555555555555556,1.0,0.6666666666666667,1.0,no,,ok

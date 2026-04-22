@@ -1,0 +1,4 @@
+video_path,model,decode_mode,token,start_window,end_window,count_or_len,score
+dataset\processed\final29\demo_inputs_v2\sentence3_MOTHER_DRINK_WATER_v2_pause.mp4,rgb,constrained_demo,MOTHER,0,7,1,0.03542584553360939
+dataset\processed\final29\demo_inputs_v2\sentence3_MOTHER_DRINK_WATER_v2_pause.mp4,rgb,constrained_demo,DRINK,8,16,1,0.06220930069684982
+dataset\processed\final29\demo_inputs_v2\sentence3_MOTHER_DRINK_WATER_v2_pause.mp4,rgb,constrained_demo,WATER,17,24,1,0.10443677753210068

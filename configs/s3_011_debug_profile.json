@@ -1,0 +1,73 @@
+{
+  "profile_id": "s3_011_debug",
+  "profile_type": "debug",
+  "description": "Developer/debug profile for s3_011. Exposes all internal signals: confidence, top-k probabilities, rolling votes, stability metrics, and pair-override triggers.",
+  "model": {
+    "run_reference": "stage3_run_s3_011",
+    "checkpoint": "E:/TKU_ASL_test/artifacts/core9_stage3/stage3_run_s3_011/best.pt",
+    "model_family": "bigru_attnpool",
+    "hidden_dim": 128,
+    "dropout": 0.1,
+    "head_type": "arcface",
+    "num_classes": 9
+  },
+  "inference": {
+    "threshold": 0.25,
+    "stability_ratio_min": 0.35,
+    "false_trigger_ratio_max": 0.60,
+    "decision_mode": "accepted_majority",
+    "min_live_frames": 8,
+    "rolling_stride": 4,
+    "majority_window_min": 3
+  },
+  "pair_overrides": {
+    "enabled": false,
+    "rules": [
+      {
+        "name": "WANT_GO_margin",
+        "confused_pair": ["WANT", "GO"],
+        "margin_threshold": 0.15,
+        "require_second_is_expected": true,
+        "enabled": false,
+        "notes": "Enable to test pair-aware correction for WANT/GO confusion. Switch to WANT if GO is #1 but WANT is #2 with margin < 0.15."
+      },
+      {
+        "name": "STUDY_WORK_margin",
+        "confused_pair": ["STUDY", "WORK"],
+        "margin_threshold": 0.15,
+        "require_second_is_expected": true,
+        "enabled": false,
+        "notes": "Enable to test pair-aware correction for STUDY/WORK confusion. Switch to STUDY if WORK is #1 but STUDY is #2 with margin < 0.15."
+      }
+    ],
+    "notes": "Pair overrides are defined but disabled by default. Enable individual rules to test pair-targeted corrections during development."
+  },
+  "display": {
+    "show_confidence": true,
+    "show_top_k": 3,
+    "show_stability_ratio": true,
+    "show_rolling_votes": true,
+    "show_false_trigger_ratio": true,
+    "show_pair_rule_trigger": true,
+    "label_display_mode": "verbose",
+    "min_display_confidence": 0.0,
+    "suppress_low_confidence_output": false
+  },
+  "logging": {
+    "log_every_rolling_step": true,
+    "log_probability_vector": true,
+    "log_pair_margin_checks": true,
+    "log_decision_trace": true,
+    "output_format": "json_lines"
+  },
+  "known_limitations": {
+    "WANT_GO_confusion": "WANT may be predicted as GO on short clips. Model predicts GO with ~0.93 confidence when expected WANT.",
+    "STUDY_WORK_confusion": "STUDY may be predicted as WORK with ~0.99 confidence. Very high model confidence in wrong label.",
+    "LEARN_local_instability": "LEARN local videos: 0/3 pass. Predicted as WORK (learn_1,2) or STUDENT (learn_3).",
+    "stable_classes": ["TEACHER", "STUDENT", "FAMILY", "GO", "SCHOOL", "WORK"],
+    "unstable_classes": ["WANT", "STUDY", "LEARN"],
+    "model_level_confusion_note": "WANT/GO and STUDY/WORK confusions are model-level (high confidence wrong predictions), not inference-level. Inference fixes have limited effect."
+  },
+  "created": "2026-04-05",
+  "frozen_baseline": "s3_011"
+}

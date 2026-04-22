@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SignLink AI - Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&amp;family=Public+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed": "#311400",
+                    "on-secondary-container": "#57657a",
+                    "tertiary": "#924700",
+                    "on-secondary-fixed-variant": "#3a485b",
+                    "inverse-primary": "#adc6ff",
+                    "secondary-container": "#d5e3fc",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#005ac2",
+                    "outline-variant": "#c2c6d6",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed": "#ffdcc6",
+                    "on-primary-fixed-variant": "#004395",
+                    "on-error-container": "#93000a",
+                    "background": "#f7f9fb",
+                    "on-primary-fixed": "#001a42",
+                    "error": "#ba1a1a",
+                    "secondary-fixed-dim": "#b9c7df",
+                    "surface": "#f7f9fb",
+                    "surface-container-low": "#f2f4f6",
+                    "outline": "#727785",
+                    "secondary": "#515f74",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed": "#d8e2ff",
+                    "surface-bright": "#f7f9fb",
+                    "on-secondary": "#ffffff",
+                    "surface-container": "#eceef0",
+                    "on-secondary-fixed": "#0d1c2e",
+                    "on-surface-variant": "#424754",
+                    "secondary-fixed": "#d5e3fc",
+                    "surface-variant": "#e0e3e5",
+                    "primary-container": "#2170e4",
+                    "on-background": "#191c1e",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-error": "#ffffff",
+                    "tertiary-container": "#b75b00",
+                    "on-tertiary-container": "#fffbff",
+                    "inverse-on-surface": "#eff1f3",
+                    "primary": "#0058be",
+                    "on-tertiary-fixed-variant": "#723600",
+                    "surface-container-high": "#e6e8ea",
+                    "on-surface": "#191c1e",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed-dim": "#ffb786",
+                    "on-primary-container": "#fefcff",
+                    "surface-dim": "#d8dadc",
+                    "inverse-surface": "#2d3133",
+                    "primary-fixed-dim": "#adc6ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Lexend"],
+                    "body": ["Public Sans"],
+                    "label": ["Public Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Public Sans', sans-serif; }
+        .font-headline { font-family: 'Lexend', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col">
+<!-- TopNavBar (Shared Component) -->
+<header class="fixed top-0 w-full z-50 bg-white dark:bg-gray-950 shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-6 py-4 max-w-full">
+<div class="flex items-center gap-2">
+<span class="text-2xl font-bold tracking-tighter text-blue-700 dark:text-blue-400 font-['Lexend']">SignLink AI</span>
+</div>
+<nav class="hidden md:flex items-center gap-8 font-['Lexend'] font-medium tracking-tight">
+<a class="text-blue-700 dark:text-blue-400 font-semibold transition-colors" href="#">Identify</a>
+<a class="text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors px-3 py-2 rounded-lg" href="#">History</a>
+<a class="text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors px-3 py-2 rounded-lg" href="#">Tutorials</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden sm:block text-gray-500 dark:text-gray-400 font-['Lexend'] text-sm hover:underline">Developer Mode</button>
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center overflow-hidden">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="minimalistic 3d avatar of a young professional with clean lines and soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALZtflaI34N0A1H9eUh6BS0jTvXSKNyISNxVbwch2vFaPMiCgetE-3m2UbSr4VKzAxrVGMGxlfb09qrZH4FS1iXyhW6QC0dNmdDVCMPrlnZ1Hl5GIwhsDdfhDozuSSSBYdU3zXB3voA7n8M8FKdDWS6pV2QoEoqVs9TkwpePXi6N7J5CeHhTGejyApX-yWx3SKxi5GQK7-nJdM9bmfs64sOHRuL1NNzMf8Mf1813Xp_yo9TIwC0R1mJ3IoRX-uPdJBM3TTLL4oL5k"/>
+</div>
+</div>
+</div>
+</header>
+<!-- SideNavBar (Shared Component - Hidden on Mobile) -->
+<aside class="hidden lg:flex fixed left-0 top-[72px] flex-col h-[calc(100vh-72px)] w-64 p-4 gap-4 bg-gray-50 dark:bg-gray-950 font-['Lexend'] text-sm border-r-0">
+<div class="mb-6 px-2">
+<h2 class="text-xl font-bold text-blue-700">Identification Tool</h2>
+<p class="text-xs text-secondary opacity-70">Empathetic Lens v1.0</p>
+</div>
+<nav class="flex flex-col gap-2 flex-grow">
+<a class="flex items-center gap-3 px-4 py-3 text-blue-700 dark:text-blue-400 font-bold bg-white dark:bg-gray-800 rounded-xl transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="front_hand">front_hand</span>
+                Identify
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-gray-500 dark:text-gray-400 hover:text-blue-600 hover:pl-2 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+                History
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-gray-500 dark:text-gray-400 hover:text-blue-600 hover:pl-2 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="school">school</span>
+                Tutorials
+            </a>
+</nav>
+<div class="mt-auto">
+<a class="flex items-center gap-3 px-4 py-3 text-gray-500 dark:text-gray-400 hover:text-blue-600 hover:pl-2 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+                Settings
+            </a>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-24 pb-12 px-6 lg:ml-64 flex flex-col items-center justify-center">
+<div class="max-w-6xl w-full">
+<!-- Editorial Header -->
+<div class="mb-16 text-center lg:text-left">
+<h1 class="font-headline font-bold text-4xl lg:text-6xl text-on-surface tracking-tight leading-tight mb-4">
+                    Bridge the gap through <br/>
+<span class="text-primary">The Empathetic Lens.</span>
+</h1>
+<p class="text-secondary text-lg lg:text-xl max-w-2xl font-body leading-relaxed">
+                    Instantly identify sign language movements with precision. Select your preferred mode of interaction to begin.
+                </p>
+</div>
+<!-- Core Entry Points: The Two Large Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+<!-- Card 1: Video Recognition -->
+<div class="group relative overflow-hidden bg-surface-container-lowest rounded-xl p-10 flex flex-col justify-between min-h-[480px] shadow-[0_12px_40px_rgba(25,28,30,0.06)] transition-all duration-300 hover:-translate-y-2 active:scale-95">
+<div class="absolute top-0 right-0 p-8 opacity-5">
+<span class="material-symbols-outlined text-[120px]" data-icon="upload">upload</span>
+</div>
+<div>
+<div class="w-16 h-16 bg-secondary-container rounded-full flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-on-secondary-container text-3xl" data-icon="upload">upload</span>
+</div>
+<h2 class="font-headline text-3xl font-bold mb-4 text-on-surface">Video Recognition</h2>
+<p class="text-secondary font-body text-lg leading-relaxed mb-6">
+                            Upload a video for analysis. Best for students, teachers, and demonstrations.
+                        </p>
+</div>
+<div>
+<button class="w-full py-6 px-8 bg-primary text-on-primary font-headline font-semibold text-lg rounded-full flex items-center justify-center gap-3 transition-all hover:bg-primary-container shadow-lg shadow-primary/20">
+                            Select Video File
+                            <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Card 2: Real-time Recognition -->
+<div class="group relative overflow-hidden bg-surface-container-lowest rounded-xl p-10 flex flex-col justify-between min-h-[480px] shadow-[0_12px_40px_rgba(25,28,30,0.06)] transition-all duration-300 hover:-translate-y-2 active:scale-95">
+<div class="absolute top-0 right-0 p-8 opacity-5">
+<span class="material-symbols-outlined text-[120px]" data-icon="videocam">videocam</span>
+</div>
+<div>
+<div class="w-16 h-16 bg-primary-fixed rounded-full flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="videocam">videocam</span>
+</div>
+<h2 class="font-headline text-3xl font-bold mb-4 text-on-surface">Real-time Recognition</h2>
+<p class="text-secondary font-body text-lg leading-relaxed mb-6">
+                            Open your camera for instant sign language detection. Best for interactive experiences.
+                        </p>
+</div>
+<div>
+<button class="w-full py-6 px-8 bg-primary text-on-primary font-headline font-semibold text-lg rounded-full flex items-center justify-center gap-3 transition-all hover:bg-primary-container shadow-lg shadow-primary/20">
+                            Start Live Camera
+                            <span class="material-symbols-outlined" data-icon="sensors">sensors</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Contextual Info (No Lines Rule) -->
+<div class="bg-surface-container-low rounded-xl p-8 flex flex-col md:flex-row items-center gap-8">
+<div class="flex-shrink-0">
+<div class="relative w-24 h-24 rounded-xl overflow-hidden bg-white">
+<img alt="Tutorial Sample" class="w-full h-full object-cover" data-alt="Close up of hands gracefully performing sign language movements in soft daylight studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD59mALjnNYgTnN8SJ9o04lyxgz2YWvH6xSerNHqLu5w-S82fxDDUYkWDP0jlasqjHNjLGhw8CC6XxKnZ3K28EG8csnLkmKzw72fWFlR_Pp-eBhIraIEksvtXuqV6Vtz_3zjBO7FbtL006dTimM-G4EbXqQcpuec99Gza967dDIvphyErzHfigJNXhIZeHmqH5IDkftImWFx9qLTjHJi7-X7I9RPfWh10X0vcSn3Wjn2UTGorelUfDa0zTmV20LR-_RPLq0E_viSkM"/>
+</div>
+</div>
+<div class="text-center md:text-left">
+<span class="inline-block px-3 py-1 bg-secondary-container text-on-secondary-container text-xs font-bold rounded-md mb-2 uppercase tracking-widest">New Guide</span>
+<h3 class="font-headline font-bold text-xl mb-1 text-on-surface">Getting Started with ASL</h3>
+<p class="text-secondary text-sm">Learn the basic hand shapes for common greetings in under 5 minutes.</p>
+</div>
+<div class="md:ml-auto">
+<button class="px-6 py-3 font-headline font-semibold text-primary hover:bg-white transition-colors rounded-xl">
+                        View Tutorial
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Shared Component - Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-white dark:bg-gray-950 flex justify-around items-center py-3 px-4 z-50">
+<a class="flex flex-col items-center gap-1 text-blue-700 dark:text-blue-400 font-semibold" href="#">
+<span class="material-symbols-outlined" data-icon="front_hand" style="font-variation-settings: 'FILL' 1;">front_hand</span>
+<span class="text-[10px] font-['Lexend']">Identify</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-500 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="text-[10px] font-['Lexend']">History</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-500 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined" data-icon="school">school</span>
+<span class="text-[10px] font-['Lexend']">Tutorials</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-500 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="text-[10px] font-['Lexend']">Settings</span>
+</a>
+</nav>
+</body></html>

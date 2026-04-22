@@ -1,0 +1,252 @@
+{
+  "bundle_name": "TKU_ASL_portable_bundle_20260422",
+  "created_at": "2026-04-22T23:42:00",
+  "project_root": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test",
+  "bundle_root": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422",
+  "active_items": [
+    "AGENTS.md",
+    ".gitignore",
+    "README_DEMO.md",
+    "README.md",
+    "README_UI_INFERENCE.md",
+    "README_LLM_UI.md",
+    "README_PORTABLE_BUNDLE.md",
+    "requirements_portable.txt",
+    "run_demo_showcase.bat",
+    "run_ui_inference_diagnosis.bat",
+    ".github",
+    "configs",
+    "scripts",
+    "llm",
+    "stitch",
+    "checkpoints/final29",
+    "dataset/manifests/final29_manifest.csv",
+    "dataset/manifests/phase2/final29_manifest_phase2_latest.csv",
+    "dataset/processed/final29",
+    "demo_outputs/final29_showcase",
+    "docs/project_execution_master.md",
+    "docs/project_verification_matrix.md",
+    "docs/project_inventory.md",
+    "docs/project_runtime_surface.md",
+    "docs/project_isolated_surface.md",
+    "docs/report_inventory.md",
+    "docs/system_reference_from_pdf.md",
+    "docs/portable_bundle_inventory.md",
+    "docs/github_upload_strategy.md",
+    "reports/phase4",
+    "reports/phase5",
+    "reports/phase6",
+    "reports/phase7",
+    "reports/ui_interactive_validation",
+    "reports/ui_snapshots",
+    "reports/hard_negative_pairs",
+    "reports/self_recorded_eval"
+  ],
+  "legacy_items": [
+    "src",
+    "scripts/legacy",
+    "train_core9_baseline.py",
+    "train_core9_enhanced.py",
+    "train_core9_stage2.py",
+    "train_core9_stage3.py",
+    "train_core9_strategy_reset.py",
+    "audit_dataset.py",
+    "build_manifest.py",
+    "demo_llm_sentence.py"
+  ],
+  "copied_items": [
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\AGENTS.md",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\AGENTS.md"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\.gitignore",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\.gitignore"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\README_DEMO.md",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\README_DEMO.md"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\README.md",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\README.md"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\README_UI_INFERENCE.md",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\README_UI_INFERENCE.md"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\README_LLM_UI.md",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\README_LLM_UI.md"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\README_PORTABLE_BUNDLE.md",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\README_PORTABLE_BUNDLE.md"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\requirements_portable.txt",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\requirements_portable.txt"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\run_demo_showcase.bat",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\run_demo_showcase.bat"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\run_ui_inference_diagnosis.bat",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\run_ui_inference_diagnosis.bat"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\.github",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\.github"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\configs",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\configs"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\scripts",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\scripts"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\llm",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\llm"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\stitch",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\stitch"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\checkpoints\\final29",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\checkpoints\\final29"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\dataset\\manifests\\final29_manifest.csv",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\dataset\\manifests\\final29_manifest.csv"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\dataset\\manifests\\phase2\\final29_manifest_phase2_latest.csv",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\dataset\\manifests\\phase2\\final29_manifest_phase2_latest.csv"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\dataset\\processed\\final29",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\dataset\\processed\\final29"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\demo_outputs\\final29_showcase",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\demo_outputs\\final29_showcase"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\docs\\project_execution_master.md",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\docs\\project_execution_master.md"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\docs\\project_verification_matrix.md",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\docs\\project_verification_matrix.md"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\docs\\project_inventory.md",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\docs\\project_inventory.md"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\docs\\project_runtime_surface.md",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\docs\\project_runtime_surface.md"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\docs\\project_isolated_surface.md",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\docs\\project_isolated_surface.md"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\docs\\report_inventory.md",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\docs\\report_inventory.md"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\docs\\system_reference_from_pdf.md",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\docs\\system_reference_from_pdf.md"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\docs\\portable_bundle_inventory.md",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\docs\\portable_bundle_inventory.md"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\docs\\github_upload_strategy.md",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\docs\\github_upload_strategy.md"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\reports\\phase4",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\reports\\phase4"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\reports\\phase5",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\reports\\phase5"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\reports\\phase6",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\reports\\phase6"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\reports\\phase7",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\reports\\phase7"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\reports\\ui_interactive_validation",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\reports\\ui_interactive_validation"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\reports\\ui_snapshots",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\reports\\ui_snapshots"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\reports\\hard_negative_pairs",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\reports\\hard_negative_pairs"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\reports\\self_recorded_eval",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\reports\\self_recorded_eval"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\src",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\legacy\\src"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\scripts\\legacy",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\legacy\\scripts"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\train_core9_baseline.py",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\legacy\\root_scripts\\train_core9_baseline.py"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\train_core9_enhanced.py",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\legacy\\root_scripts\\train_core9_enhanced.py"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\train_core9_stage2.py",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\legacy\\root_scripts\\train_core9_stage2.py"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\train_core9_stage3.py",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\legacy\\root_scripts\\train_core9_stage3.py"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\train_core9_strategy_reset.py",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\legacy\\root_scripts\\train_core9_strategy_reset.py"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\audit_dataset.py",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\legacy\\root_scripts\\audit_dataset.py"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\build_manifest.py",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\legacy\\root_scripts\\build_manifest.py"
+    },
+    {
+      "source": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_test\\demo_llm_sentence.py",
+      "target": "C:\\Users\\qqq0245\\Desktop\\TKU_ASL_portable_bundle_20260422\\legacy\\root_scripts\\demo_llm_sentence.py"
+    }
+  ],
+  "notes": [
+    "Active runtime keeps original relative paths so scripts continue to work.",
+    "Historical code is preserved under legacy/ for GitHub handoff without polluting the runnable mainline.",
+    "Use scripts/verify_portable_bundle.py inside the bundle to re-run the machine validation set."
+  ]
+}

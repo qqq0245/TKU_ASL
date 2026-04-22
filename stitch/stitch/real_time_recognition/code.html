@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SignLink AI - Real-time Recognition</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&amp;family=Public+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#311400",
+                        "on-secondary-container": "#57657a",
+                        "tertiary": "#924700",
+                        "on-secondary-fixed-variant": "#3a485b",
+                        "inverse-primary": "#adc6ff",
+                        "secondary-container": "#d5e3fc",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#005ac2",
+                        "outline-variant": "#c2c6d6",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#ffdcc6",
+                        "on-primary-fixed-variant": "#004395",
+                        "on-error-container": "#93000a",
+                        "background": "#f7f9fb",
+                        "on-primary-fixed": "#001a42",
+                        "error": "#ba1a1a",
+                        "secondary-fixed-dim": "#b9c7df",
+                        "surface": "#f7f9fb",
+                        "surface-container-low": "#f2f4f6",
+                        "outline": "#727785",
+                        "secondary": "#515f74",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed": "#d8e2ff",
+                        "surface-bright": "#f7f9fb",
+                        "on-secondary": "#ffffff",
+                        "surface-container": "#eceef0",
+                        "on-secondary-fixed": "#0d1c2e",
+                        "on-surface-variant": "#424754",
+                        "secondary-fixed": "#d5e3fc",
+                        "surface-variant": "#e0e3e5",
+                        "primary-container": "#2170e4",
+                        "on-background": "#191c1e",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-error": "#ffffff",
+                        "tertiary-container": "#b75b00",
+                        "on-tertiary-container": "#fffbff",
+                        "inverse-on-surface": "#eff1f3",
+                        "primary": "#0058be",
+                        "on-tertiary-fixed-variant": "#723600",
+                        "surface-container-high": "#e6e8ea",
+                        "on-surface": "#191c1e",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb786",
+                        "on-primary-container": "#fefcff",
+                        "surface-dim": "#d8dadc",
+                        "inverse-surface": "#2d3133",
+                        "primary-fixed-dim": "#adc6ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Lexend"],
+                        "body": ["Public Sans"],
+                        "label": ["Public Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .glass-overlay {
+            background: rgba(247, 249, 251, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased overflow-hidden h-screen flex flex-col">
+<!-- Top Navigation Anchor -->
+<header class="fixed top-0 w-full z-50 bg-white dark:bg-gray-950 shadow-sm dark:shadow-none flex justify-between items-center px-6 py-4 max-w-full">
+<div class="flex items-center gap-3">
+<span class="text-2xl font-bold tracking-tighter text-blue-700 dark:text-blue-400 font-headline">SignLink AI</span>
+<div class="h-4 w-px bg-outline-variant mx-2"></div>
+<span class="font-headline font-medium tracking-tight text-blue-700 dark:text-blue-400">Identify</span>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex gap-8 items-center font-headline font-medium tracking-tight">
+<a class="text-blue-700 dark:text-blue-400 font-semibold transition-colors" href="#">Identify</a>
+<a class="text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors px-3 py-1 rounded-lg" href="#">History</a>
+<a class="text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors px-3 py-1 rounded-lg" href="#">Tutorials</a>
+</nav>
+<button class="px-4 py-2 text-sm font-semibold rounded-full bg-gray-50 dark:bg-gray-900 text-gray-500 dark:text-gray-400 hover:bg-gray-100 transition-colors active:scale-95 duration-200">
+                Developer Mode
+            </button>
+</div>
+</header>
+<main class="flex-1 flex pt-20 pb-0 overflow-hidden">
+<!-- Sidebar Navigation (Mapped from JSON) -->
+<aside class="hidden md:flex flex-col h-full w-64 bg-gray-50 dark:bg-gray-950 p-4 gap-4 transition-all duration-300 ease-in-out">
+<div class="flex flex-col gap-1 px-2 mb-4">
+<h2 class="font-headline text-xl font-bold text-blue-700">Identification Tool</h2>
+<p class="text-xs text-on-surface-variant">Empathetic Lens v1.0</p>
+</div>
+<nav class="flex flex-col gap-2 flex-1">
+<a class="flex items-center gap-3 px-4 py-3 font-headline text-sm text-blue-700 dark:text-blue-400 font-bold bg-white dark:bg-gray-800 rounded-xl transition-all hover:pl-5" href="#">
+<span class="material-symbols-outlined" data-icon="front_hand">front_hand</span>
+                    Identify
+                </a>
+<a class="flex items-center gap-3 px-4 py-3 font-headline text-sm text-gray-500 dark:text-gray-400 hover:text-blue-600 transition-all hover:pl-5" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+                    History
+                </a>
+<a class="flex items-center gap-3 px-4 py-3 font-headline text-sm text-gray-500 dark:text-gray-400 hover:text-blue-600 transition-all hover:pl-5" href="#">
+<span class="material-symbols-outlined" data-icon="school">school</span>
+                    Tutorials
+                </a>
+</nav>
+<div class="mt-auto">
+<a class="flex items-center gap-3 px-4 py-3 font-headline text-sm text-gray-500 dark:text-gray-400 hover:text-blue-600 transition-all hover:pl-5" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+                    Settings
+                </a>
+</div>
+</aside>
+<!-- Recognition Core Canvas -->
+<div class="flex-1 flex flex-col md:flex-row gap-6 p-6">
+<!-- Camera Viewport (Primary Center) -->
+<div class="flex-1 relative flex flex-col min-h-0">
+<div class="relative flex-1 bg-surface-variant rounded-xl overflow-hidden shadow-sm ring-1 ring-black/5">
+<!-- Placeholder for Camera Stream -->
+<img alt="POV of camera feed" class="w-full h-full object-cover" data-alt="Modern interior room with soft natural lighting, high resolution camera view of a neutral background suitable for hand gesture recognition" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIQT7oLwAs8p2k4gifekdcXmWk-DG4nStktPU1cErHkc9g8jjpvfXIlbWEuVoSqaEZ4o2pSr_sEZ39CzQ0ey67NPjGOmRwGnx8R9C69_CQ7qV6C45xBhPIgEMx8-xlAkj_qfL1we5mcUE0P6VkVx0rjMA7M0pfrhRAuduPOH6wznYlQ2YKI5p0cJeND6FWwlmmPH18EdKspt6huPnpT10oAVpuQU9LtgcGnCTgfD1aoJOaI_trJzF19h_qu8CS4wvfeOqe7tiarQA"/>
+<!-- Bounding Box Indicator -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="w-72 h-72 border-2 border-primary/40 rounded-3xl relative">
+<div class="absolute top-0 left-0 w-8 h-8 border-t-4 border-l-4 border-primary rounded-tl-xl"></div>
+<div class="absolute top-0 right-0 w-8 h-8 border-t-4 border-r-4 border-primary rounded-tr-xl"></div>
+<div class="absolute bottom-0 left-0 w-8 h-8 border-b-4 border-l-4 border-primary rounded-bl-xl"></div>
+<div class="absolute bottom-0 right-0 w-8 h-8 border-b-4 border-r-4 border-primary rounded-br-xl"></div>
+</div>
+</div>
+<!-- Overlay Controls -->
+<div class="absolute top-4 right-4 flex flex-col gap-2">
+<button class="glass-overlay p-3 rounded-full text-on-surface hover:bg-white transition-colors">
+<span class="material-symbols-outlined" data-icon="polyline">polyline</span>
+</button>
+<button class="glass-overlay p-3 rounded-full text-on-surface hover:bg-white transition-colors">
+<span class="material-symbols-outlined" data-icon="flip_camera_ios">flip_camera_ios</span>
+</button>
+</div>
+<!-- Floating Tip Overlay -->
+<div class="absolute bottom-6 left-1/2 -translate-x-1/2 glass-overlay px-6 py-3 rounded-full shadow-lg flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="lightbulb">lightbulb</span>
+<span class="text-sm font-medium">Keep hands clearly visible</span>
+</div>
+</div>
+</div>
+<!-- Right Sidebar (Status) -->
+<div class="w-full md:w-80 flex flex-col gap-4">
+<!-- Status Bento Grid -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col gap-6">
+<h3 class="font-headline text-lg font-bold">System Status</h3>
+<div class="space-y-4">
+<div class="flex items-center justify-between group">
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-gray-300"></div>
+<span class="text-sm text-on-surface-variant group-hover:text-on-surface">Waiting for action</span>
+</div>
+<span class="material-symbols-outlined text-gray-300" data-icon="check_circle">check_circle</span>
+</div>
+<div class="flex items-center justify-between group">
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-primary animate-pulse"></div>
+<span class="text-sm font-semibold text-primary">Detecting gesture</span>
+</div>
+<span class="material-symbols-outlined text-primary" data-icon="radio_button_checked">radio_button_checked</span>
+</div>
+<div class="flex items-center justify-between group opacity-50">
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-gray-300"></div>
+<span class="text-sm text-on-surface-variant">Recognizing...</span>
+</div>
+<span class="material-symbols-outlined text-gray-300" data-icon="pending">pending</span>
+</div>
+<div class="flex items-center justify-between group opacity-50">
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-gray-300"></div>
+<span class="text-sm text-on-surface-variant">Completed</span>
+</div>
+<span class="material-symbols-outlined text-gray-300" data-icon="task_alt">task_alt</span>
+</div>
+</div>
+<div class="pt-4 border-t border-surface-container">
+<div class="flex items-center justify-between mb-2">
+<span class="text-xs uppercase tracking-wider font-bold text-on-surface-variant">Recognition Quality</span>
+<span class="text-xs font-bold text-green-600">High</span>
+</div>
+<div class="h-2 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-green-500 w-[85%] rounded-full"></div>
+</div>
+<p class="text-[10px] mt-2 text-on-surface-variant leading-relaxed">Stability: High. Lightning: Optimal. Hands: 2 detected.</p>
+</div>
+</div>
+<!-- Tips Card -->
+<div class="bg-primary-container/10 p-6 rounded-xl border border-primary-container/20 flex flex-col gap-2">
+<span class="text-xs font-bold text-primary uppercase">Quick Tip</span>
+<p class="text-sm text-on-secondary-container">Move closer to camera for better accuracy when performing complex finger spells.</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Bar (Results & History) -->
+<footer class="w-full bg-surface-container-low px-6 py-6 border-t-0 shadow-[0_-4px_20px_rgba(0,0,0,0.03)] z-40">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row items-end gap-8">
+<!-- Current Result (The Editorial Hero) -->
+<div class="flex-1 flex flex-col gap-1 min-w-[280px]">
+<span class="text-xs font-bold text-primary uppercase tracking-widest">Identified Gesture</span>
+<div class="flex items-baseline gap-4">
+<h1 class="font-headline text-5xl md:text-6xl font-extrabold tracking-tighter text-on-surface">WORK</h1>
+<span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-tight">98% Confidence</span>
+</div>
+</div>
+<!-- Recent History List (Bento-style chips) -->
+<div class="flex-[2] flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="text-xs font-bold text-on-surface-variant uppercase tracking-widest">Recent Sessions</span>
+<button class="text-xs font-bold text-primary hover:underline">View All</button>
+</div>
+<div class="flex flex-wrap gap-2">
+<div class="bg-surface-container-lowest px-4 py-2 rounded-xl flex items-center gap-3 shadow-sm">
+<span class="text-sm font-medium">THANK YOU</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="text-[10px] font-bold text-on-surface-variant">2m ago</span>
+</div>
+<div class="bg-surface-container-lowest px-4 py-2 rounded-xl flex items-center gap-3 shadow-sm">
+<span class="text-sm font-medium">HELLO</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="text-[10px] font-bold text-on-surface-variant">5m ago</span>
+</div>
+<div class="bg-surface-container-lowest px-4 py-2 rounded-xl flex items-center gap-3 shadow-sm">
+<span class="text-sm font-medium">FRIEND</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="text-[10px] font-bold text-on-surface-variant">12m ago</span>
+</div>
+<div class="bg-surface-container-lowest px-4 py-2 rounded-xl flex items-center gap-3 shadow-sm opacity-50">
+<span class="text-sm font-medium">GOOD</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="text-[10px] font-bold text-on-surface-variant">15m ago</span>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex gap-3">
+<button class="px-6 py-4 rounded-xl bg-surface-container-highest text-on-surface font-bold text-sm hover:bg-surface-container-high transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="delete">delete</span>
+                    Clear
+                </button>
+<button class="px-8 py-4 rounded-xl bg-primary text-on-primary font-bold text-sm shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="pause_circle">pause_circle</span>
+                    Pause Recognition
+                </button>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,2 @@
+video_path,model,decode_mode,expected_sequence,pred_sequence,num_windows,avg_confidence,raw_model_confidence,final_decision_confidence,avg_margin,segment_consistency,template_match,template_margin,collapse_stability,used_fallback,fallback_reason,status
+dataset\processed\final29\demo_inputs_v2\sentence2_STUDENT_STUDY_BOOK_v2_pause.mp4,fusion,constrained_demo,STUDENT STUDY BOOK,STUDENT STUDY BOOK,24,0.28819936513900757,0.29569519869983196,0.8062958428289064,0.12454575827966134,0.8,1.0,0.6666666666666667,0.6666666666666666,no,,ok

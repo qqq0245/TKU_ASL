@@ -1,0 +1,7 @@
+video_path,model,expected_sequence,pred_sequence,num_windows,avg_confidence,status
+dataset\processed\final29\demo_inputs\sentence1_STUDENT_GO_SCHOOL.mp4,fusion,STUDENT GO SCHOOL,FAMILY STUDY,14,0.4755876160093716,ok
+dataset\processed\final29\demo_inputs\sentence2_STUDENT_STUDY_BOOK.mp4,fusion,STUDENT STUDY BOOK,STUDY,13,0.26848771480413586,ok
+dataset\processed\final29\demo_inputs\sentence3_MOTHER_DRINK_WATER.mp4,fusion,MOTHER DRINK WATER,EAT,14,0.37990131974220276,ok
+dataset\processed\final29\demo_inputs\sentence1_STUDENT_GO_SCHOOL.mp4,rgb,STUDENT GO SCHOOL,STUDY,14,0.23398717333163535,ok
+dataset\processed\final29\demo_inputs\sentence2_STUDENT_STUDY_BOOK.mp4,rgb,STUDENT STUDY BOOK,,13,0.1571932423573274,ok
+dataset\processed\final29\demo_inputs\sentence3_MOTHER_DRINK_WATER.mp4,rgb,MOTHER DRINK WATER,WATER EAT,14,0.24891948593514307,ok

@@ -1,0 +1,46 @@
+{
+  "phase": "phase7",
+  "input": "dataset\\processed\\final29\\demo_inputs",
+  "models": [
+    "fusion",
+    "rgb"
+  ],
+  "videos_processed": 3,
+  "window_size": 32,
+  "stride": 8,
+  "smoothing_window": 3,
+  "confidence_threshold": 0.3,
+  "window_csv": "reports\\phase7\\phase7_window_predictions.csv",
+  "sequence_csv": "reports\\phase7\\phase7_sequence_outputs.csv",
+  "ready": true,
+  "demo_sentences": [
+    "sentence1_STUDENT_GO_SCHOOL.mp4",
+    "sentence2_STUDENT_STUDY_BOOK.mp4",
+    "sentence3_MOTHER_DRINK_WATER.mp4"
+  ],
+  "fusion_outputs": {
+    "STUDENT GO SCHOOL": "FAMILY STUDY",
+    "STUDENT STUDY BOOK": "STUDY",
+    "MOTHER DRINK WATER": "EAT"
+  },
+  "rgb_outputs": {
+    "STUDENT GO SCHOOL": "STUDY",
+    "STUDENT STUDY BOOK": "",
+    "MOTHER DRINK WATER": "WATER EAT"
+  },
+  "fusion_rgb_differences": 3,
+  "most_stable_sentence": "STUDENT STUDY BOOK",
+  "most_confusing_tokens": [
+    "STUDY",
+    "EAT",
+    "FAMILY",
+    "WATER"
+  ],
+  "showcase_ready": false,
+  "tuning_priority": [
+    "window_size",
+    "stride",
+    "smoothing",
+    "confidence_threshold"
+  ]
+}

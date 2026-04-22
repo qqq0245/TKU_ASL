@@ -1,0 +1,13 @@
+showcase_tag=portable_rebaseline_20260423
+input=dataset\processed\final29\demo_inputs_v2
+default_model=fusion
+route_mode=yes
+route_config=configs\final29_demo_route_config.json
+decode_mode=constrained_demo
+sequence_csv=demo_outputs\final29_showcase\csv\showcase_sequence_route_portable_rebaseline_20260423.csv
+window_csv=demo_outputs\final29_showcase\csv\showcase_window_route_portable_rebaseline_20260423.csv
+
+sentence_outputs:
+- STUDENT GO SCHOOL [fusion] -> STUDENT GO SCHOOL
+- STUDENT STUDY BOOK [fusion] -> STUDENT STUDY BOOK
+- MOTHER DRINK WATER [rgb] -> MOTHER DRINK WATER

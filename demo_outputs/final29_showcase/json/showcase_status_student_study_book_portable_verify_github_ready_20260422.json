@@ -1,0 +1,22 @@
+{
+  "phase": "phase7b",
+  "input": "dataset\\processed\\final29\\demo_inputs_v2\\sentence2_STUDENT_STUDY_BOOK_v2_pause.mp4",
+  "models": [
+    "fusion"
+  ],
+  "decode_mode": "constrained_demo",
+  "videos_processed": 1,
+  "window_size": 40,
+  "stride": 6,
+  "smoothing_window": 5,
+  "confidence_threshold": 0.24,
+  "min_token_run": 1,
+  "blank_gap_frames": 8,
+  "margin_threshold": 0.05,
+  "fallback_enabled": true,
+  "fallback_model": "rgb",
+  "window_csv": "demo_outputs\\final29_showcase\\csv\\showcase_window_student_study_book_portable_verify_github_ready_20260422.csv",
+  "sequence_csv": "demo_outputs\\final29_showcase\\csv\\showcase_sequence_student_study_book_portable_verify_github_ready_20260422.csv",
+  "segment_csv": "demo_outputs\\final29_showcase\\csv\\phase7b_segment_analysis.csv",
+  "ready": true
+}

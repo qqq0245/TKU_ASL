@@ -1,0 +1,4 @@
+video_path,model,decode_mode,expected_sequence,pred_sequence,num_windows,avg_confidence,used_fallback,fallback_reason,status
+dataset\processed\final29\demo_inputs_v2\sentence1_STUDENT_GO_SCHOOL_v2_pause.mp4,fusion,constrained_demo,STUDENT GO SCHOOL,STUDENT GO SCHOOL,25,0.11856679742534955,no,,ok
+dataset\processed\final29\demo_inputs_v2\sentence2_STUDENT_STUDY_BOOK_v2_pause.mp4,fusion,constrained_demo,STUDENT STUDY BOOK,STUDENT STUDY BOOK,24,0.28925516704718274,no,,ok
+dataset\processed\final29\demo_inputs_v2\sentence3_MOTHER_DRINK_WATER_v2_pause.mp4,fusion,constrained_demo,MOTHER DRINK WATER,MOTHER DRINK WATER,25,0.13224714621901512,no,,ok

@@ -1,0 +1,16 @@
+{
+  "phase": "phase4",
+  "run_mode": "full",
+  "device": "cuda",
+  "train_completed": true,
+  "eval_completed": true,
+  "best_checkpoint": "checkpoints\\final29\\skeleton\\best.pt",
+  "last_checkpoint": "checkpoints\\final29\\skeleton\\last.pt",
+  "best_val_macro_f1": 0.16043982350150895,
+  "train_samples": 521,
+  "val_samples": 120,
+  "metrics_csv": "reports\\phase4\\phase4_metrics.csv",
+  "confusion_csv": "reports\\phase4\\phase4_confusion_matrix.csv",
+  "test_evaluated": true,
+  "test_self_evaluated": true
+}

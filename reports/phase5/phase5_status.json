@@ -1,0 +1,18 @@
+{
+  "phase": "phase5",
+  "run_mode": "full",
+  "device": "cuda",
+  "train_completed": true,
+  "eval_completed": true,
+  "best_checkpoint": "checkpoints\\final29\\rgb\\best.pt",
+  "last_checkpoint": "checkpoints\\final29\\rgb\\last.pt",
+  "best_val_macro_f1": 0.2611658456486043,
+  "train_samples": 521,
+  "val_samples": 120,
+  "backbone": "efficientnet_b0",
+  "pretrained_loaded": true,
+  "metrics_csv": "reports\\phase5\\phase5_metrics.csv",
+  "confusion_csv": "reports\\phase5\\phase5_confusion_matrix.csv",
+  "test_evaluated": true,
+  "test_self_evaluated": true
+}

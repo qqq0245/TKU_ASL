@@ -1,0 +1,7 @@
+video_name,video_path,file_size_bytes,duration_sec,frame_count,fps,readable,mapped_sentence,spelling_status,detected_index,is_new_recording_candidate,naming_note
+MOTHER_DRINK_WATER_4.mp4,C:\Users\qqq0245\Desktop\TKU_ASL_test\連續\MOTHER_DRINK_WATER_4.mp4,4114348,11.089,331,29.848683,yes,MOTHER DRINK WATER,ok,4,yes,
+MOTHER_DRINK_WATER_5.mp4,C:\Users\qqq0245\Desktop\TKU_ASL_test\連續\MOTHER_DRINK_WATER_5.mp4,4003769,10.945,324,29.601747,yes,MOTHER DRINK WATER,ok,5,yes,
+MOTHER_DRINK_WATER_6.mp4,C:\Users\qqq0245\Desktop\TKU_ASL_test\連續\MOTHER_DRINK_WATER_6.mp4,4700995,12.881,382,29.655392,yes,MOTHER DRINK WATER,ok,6,yes,
+MOTHER_DRINK_WATER__7.mp4,C:\Users\qqq0245\Desktop\TKU_ASL_test\連續\MOTHER_DRINK_WATER__7.mp4,3894433,10.641,315,29.601554,yes,MOTHER DRINK WATER,ok,7,yes,double_underscore_in_name
+MOTHER_DRINK_WATER_8.mp4,C:\Users\qqq0245\Desktop\TKU_ASL_test\連續\MOTHER_DRINK_WATER_8.mp4,3609940,9.777,292,29.864892,yes,MOTHER DRINK WATER,ok,8,yes,
+STUDENT_STUDY_BOOK_4.mp4,C:\Users\qqq0245\Desktop\TKU_ASL_test\連續\STUDENT_STUDY_BOOK_4.mp4,3482351,9.441,282,29.868663,yes,STUDENT STUDY BOOK,ok,4,yes,
